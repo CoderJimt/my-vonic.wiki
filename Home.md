@@ -6,6 +6,7 @@ my-vonic-app.zip 解压后
 #cd my-vonic-app
 <br>
 安装依赖
+<br>
 #npm install
 <br>
 
