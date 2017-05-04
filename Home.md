@@ -19,3 +19,6 @@ my-vonic-app.zip 解压后
 <br>
 #npm run dev
 
+<br>
+打包上生产
+#npm run build
